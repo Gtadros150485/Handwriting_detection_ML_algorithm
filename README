@@ -1,0 +1,5 @@
+This porblem is ment to know the numbers written using a vector 784 pixes
+i.e 28*28
+so how to solve this as we take the picture as a vector of size 784
+
+let us try to use ML
