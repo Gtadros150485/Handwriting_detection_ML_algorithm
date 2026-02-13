@@ -28,3 +28,4 @@ print("predicted label", prediction)
 
 plt.imshow(sample.reshape(8, 8), cmap='gray')
 plt.show()
+
